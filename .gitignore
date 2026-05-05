@@ -1,0 +1,48 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.egg-info/
+.eggs/
+dist/
+build/
+*.egg
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Inference & evaluation outputs
+*.jsonl
+*.pkl
+*.csv
+
+# Jupyter Notebooks
+.ipynb_checkpoints/
+*.ipynb
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# API keys / secrets
+.env
+*.env
+
+# Logs
+*.log
+
+# Hugging Face Dataset files
+dataset/**/*.json
+dataset/**/*.jpg
+dataset/**/*.png
+dataset/**/*.PNG
+dataset/**/*.jpeg
